@@ -1,0 +1,19 @@
+generator client {
+  provider = "prisma-client-js"
+  output = "../generate/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Cliente {
+  id   String @id @default(uuid())
+  nome String
+}
+
+model Produto {
+  id    String @id @default(uuid())
+  nome  String
+  preco Float
+}
